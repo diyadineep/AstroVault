@@ -1,4 +1,4 @@
-# 🚀 AstroVault
+#  AstroVault
 
 **A Multi-Tenant SaaS Platform for Space Research Document Management**
 
@@ -6,7 +6,7 @@ Built with Python, Flask and PostgreSQL
 
 ---
 
-## 🌌 Overview
+##  Overview
 
 **AstroVault** is a web-based document management platform designed to help space research organizations manage projects, organize research documents and collaborate with team members through a centralized application.
 
@@ -16,7 +16,7 @@ Built using **Python, Flask and PostgreSQL**, AstroVault combines backend applic
 
 ---
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Space research organizations work with numerous research papers, technical reports, project documents and other digital resources.
 
@@ -26,22 +26,22 @@ AstroVault addresses these challenges by providing a structured document managem
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-- 🏢 **Organization Management:** Support organization-specific users and data.
-- 🔐 **User Authentication:** Registration, login, logout and session-based access.
-- 🛡️ **Role-Based Access Control:** Manage roles, permissions and user-role assignments.
-- 📁 **Project Management:** Create, update and organize research projects.
-- 👥 **Project Collaboration:** Assign users as project members and manage memberships.
-- 🗂️ **Folder Management:** Create and organize folders, including nested folder structures.
-- 📄 **File Management:** Upload, view and download research documents.
-- 🔄 **File Versioning:** Upload and maintain multiple versions of documents.
-- 📊 **Dashboard:** Display organizational and project-related statistics.
-- 📝 **Activity Logging:** Maintain records of important user and application activities.
+-  **Organization Management:** Support organization-specific users and data.
+-  **User Authentication:** Registration, login, logout and session-based access.
+-  **Role-Based Access Control:** Manage roles, permissions and user-role assignments.
+-  **Project Management:** Create, update and organize research projects.
+-  **Project Collaboration:** Assign users as project members and manage memberships.
+-  **Folder Management:** Create and organize folders, including nested folder structures.
+-  **File Management:** Upload, view and download research documents.
+-  **File Versioning:** Upload and maintain multiple versions of documents.
+-  **Dashboard:** Display organizational and project-related statistics.
+-  **Activity Logging:** Maintain records of important user and application activities.
 
 ---
 
-## 🏗️ Technology Stack
+##  Technology Stack
 
 | **Technology** | **Purpose** |
 |---|---|
@@ -58,7 +58,7 @@ AstroVault addresses these challenges by providing a structured document managem
 
 ---
 
-## 🧩 System Architecture
+##  System Architecture
 
 AstroVault follows a web-based application architecture in which users interact with the Flask application, which processes requests, performs access checks and communicates with the PostgreSQL database.
 
@@ -95,7 +95,7 @@ AstroVault follows a web-based application architecture in which users interact 
 
 ---
 
-## 🗄️ Database Design
+##  Database Design
 
 AstroVault uses a relational database consisting of **12 interconnected tables** to manage organizational information, users, permissions, projects and documents.
 
@@ -130,7 +130,7 @@ AstroVault uses a relational database consisting of **12 interconnected tables**
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ASTROVAULT/
@@ -157,7 +157,7 @@ ASTROVAULT/
 
 ---
 
-## ⚙️ Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -232,7 +232,7 @@ http://127.0.0.1:5000/
 
 ---
 
-## 🔐 Multi-Tenant Architecture
+##  Multi-Tenant Architecture
 
 AstroVault uses an organization-oriented data model in which users, projects, folders and documents are associated with their respective organizations.
 
@@ -244,16 +244,16 @@ The platform also incorporates role-based permissions to control access to prote
 
 ##  Future Scope
 
-- ☁️ Integration with Azure Blob Storage for cloud-based document storage.
-- 🌐 Deployment using Azure App Service.
-- 🔎 Advanced document search and filtering.
-- 📊 Enhanced analytics and reporting.
-- 🤝 Improved collaboration and document-sharing capabilities.
-- 🔒 Additional security and access-control enhancements.
+-  Integration with Azure Blob Storage for cloud-based document storage.
+-  Deployment using Azure App Service.
+-  Advanced document search and filtering.
+-  Enhanced analytics and reporting.
+-  Improved collaboration and document-sharing capabilities.
+-  Additional security and access-control enhancements.
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Diya Dineep**
 
